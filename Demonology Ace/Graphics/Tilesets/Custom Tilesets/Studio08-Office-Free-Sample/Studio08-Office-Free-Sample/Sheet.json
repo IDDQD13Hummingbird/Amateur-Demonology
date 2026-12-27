@@ -1,0 +1,118 @@
+{
+  "image": "Sheet.png",
+  "grid": 16,
+  "frames": {
+    "oak_desk": {
+      "x": 24,
+      "y": 34,
+      "w": 48,
+      "h": 28,
+      "file": "Sprites/oak_desk.png"
+    },
+    "teal_chair_back": {
+      "x": 136,
+      "y": 36,
+      "w": 16,
+      "h": 23,
+      "file": "Sprites/teal_chair_back.png"
+    },
+    "teal_chair_front": {
+      "x": 232,
+      "y": 36,
+      "w": 16,
+      "h": 23,
+      "file": "Sprites/teal_chair_front.png"
+    },
+    "display_sunset": {
+      "x": 326,
+      "y": 40,
+      "w": 20,
+      "h": 16,
+      "file": "Sprites/display_sunset.png"
+    },
+    "keyboard": {
+      "x": 41,
+      "y": 141,
+      "w": 14,
+      "h": 5,
+      "file": "Sprites/keyboard.png"
+    },
+    "mouse": {
+      "x": 142,
+      "y": 141,
+      "w": 4,
+      "h": 5,
+      "file": "Sprites/mouse.png"
+    },
+    "desk_lamp": {
+      "x": 232,
+      "y": 135,
+      "w": 15,
+      "h": 17,
+      "file": "Sprites/desk_lamp.png"
+    },
+    "mug_teal": {
+      "x": 332,
+      "y": 140,
+      "w": 8,
+      "h": 7,
+      "file": "Sprites/mug_teal.png"
+    },
+    "bookcase_low": {
+      "x": 32,
+      "y": 223,
+      "w": 32,
+      "h": 34,
+      "file": "Sprites/bookcase_low.png"
+    },
+    "planter": {
+      "x": 128,
+      "y": 230,
+      "w": 32,
+      "h": 19,
+      "file": "Sprites/planter.png"
+    },
+    "pencil_cup": {
+      "x": 236,
+      "y": 234,
+      "w": 8,
+      "h": 12,
+      "file": "Sprites/pencil_cup.png"
+    },
+    "books": {
+      "x": 328,
+      "y": 234,
+      "w": 15,
+      "h": 11,
+      "file": "Sprites/books.png"
+    },
+    "cactus": {
+      "x": 42,
+      "y": 328,
+      "w": 11,
+      "h": 16,
+      "file": "Sprites/cactus.png"
+    },
+    "desk_phone": {
+      "x": 137,
+      "y": 330,
+      "w": 13,
+      "h": 11,
+      "file": "Sprites/desk_phone.png"
+    },
+    "fan": {
+      "x": 231,
+      "y": 324,
+      "w": 18,
+      "h": 24,
+      "file": "Sprites/fan.png"
+    },
+    "studio_cat": {
+      "x": 323,
+      "y": 329,
+      "w": 26,
+      "h": 13,
+      "file": "Sprites/studio_cat.png"
+    }
+  }
+}
